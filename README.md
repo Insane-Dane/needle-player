@@ -4,6 +4,14 @@ A small, lightweight Apple Music player for Windows.
 
 Needle is a 1.5 MB app that opens Apple's own web player ([music.apple.com](https://music.apple.com)) in its own window, using the Edge WebView2 engine that Windows already ships with. You don't need the full Apple Music app or a browser tab left open.
 
+## Why
+
+I wanted Apple Music running while I play games, without losing performance and without a lot of setup. The Apple Music app for Windows was more than I needed, and keeping a browser open meant more running in the background. So Needle is built around three goals:
+
+- **Stay out of the way while gaming.** It sits in the tray, and your keyboard's media keys control the music from inside the game.
+- **Use as little as possible.** Hidden in the tray, it used under 1% CPU and about 165–210 MB of RAM on one test PC.
+- **Minimal setup.** Run one exe, sign in once, and you're done.
+
 > **Unofficial.** Needle is not made by, affiliated with, or endorsed by Apple. Apple Music is a trademark of Apple Inc. You need your own Apple Music subscription.
 
 ## Features
